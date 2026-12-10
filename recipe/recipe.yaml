@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.2.10"
+  version: "0.2.12"
 
 package:
   name: mathparse
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/m/mathparse/mathparse-${{ version }}.tar.gz
-  sha256: 5a622b7d0cf62edacd1915436c68f0c36b4aa6fe3a2f120891a33f53edbf52d9
+  sha256: c6d9512b873494163b3e343fc32a9de2443d4d8b75f6dad7374eb2500bafa99b
 
 build:
   number: 0
